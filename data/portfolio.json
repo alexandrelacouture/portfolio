@@ -183,34 +183,34 @@
   },
   "mobility": [
     {
-      "destination": "TODO: destination 1",
-      "code": "",
-      "type": "TODO: exchange, internship, summer school…",
-      "period": "TODO: when",
-      "where": "TODO: university / company and city",
-      "why": "TODO: why this place",
-      "employer": "TODO: how it fits with your employer"
+      "destination": "Kraków, Poland - AGH University",
+      "code": "PL",
+      "type": "Erasmus+ exchange semester, master level",
+      "period": "Autumn 2028 (semester 9 of my engineering degree)",
+      "where": "AGH University of Krakow, Faculty of Computer Science, Electronics and Telecommunications, master Electronics and Telecommunications (Networks and Services track)",
+      "why": "The Networks and Services track is all about telecom networks. In the winter semester I could take Optical Networks, Modelling and simulation of networks and services, and Introduction to LTE, from the list of courses AGH opens to exchange students. Since I play volleyball, Poland has a bonus for me: its professional league is a big one, with top-level matches to watch.",
+      "employer": "At Altys I configure and monitor the network infrastructure. These courses would teach me how networks are designed and modelled, not only how they are run."
     },
     {
-      "destination": "TODO: destination 2",
-      "code": "",
-      "type": "TODO",
-      "period": "TODO: when",
-      "where": "TODO: where exactly",
-      "why": "TODO: why",
-      "employer": "TODO: link with your employer"
+      "destination": "Padua, Italy - University of Padova",
+      "code": "IT",
+      "type": "Erasmus+ exchange semester, master level",
+      "period": "Autumn 2028 (semester 9)",
+      "where": "University of Padova, Department of Information Engineering, masters Computer Engineering and ICT for Internet and Multimedia (both in English)",
+      "why": "In the first semester I could take Distributed Systems, Information Security and Wireless Networks, and exchange students can pick any course marked as open to them. Italy also matters to me: volleyball is huge there, and the Italian professional league is one of the best in the world. As a volleyball player, that is a real plus for me.",
+      "employer": "At Altys I set up backups for critical systems and apply cybersecurity best practices. Distributed systems and security are the next step for this work. Cloud is also my weak point, and I want to learn it, both for my own knowledge and for a future job."
     },
     {
-      "destination": "TODO: destination 3",
-      "code": "",
-      "type": "TODO",
-      "period": "TODO: when",
-      "where": "TODO: where exactly",
-      "why": "TODO: why",
-      "employer": "TODO: link with your employer"
+      "destination": "Bucharest, Romania - POLITEHNICA Bucharest",
+      "code": "RO",
+      "type": "Erasmus+ exchange semester, master level",
+      "period": "Autumn 2028 (semester 9)",
+      "where": "POLITEHNICA Bucharest, masters taught in English: Parallel and Distributed Computer Systems, Advanced Cybersecurity, Advanced Computing in Embedded Systems",
+      "why": "I can choose my courses myself on UPB's Erasmus platform, even from another faculty. For example: Security Protocols, Distributed and High Performance Computing, and Microcontrollers and Embedded Systems.",
+      "employer": "At Altys I also write C modules for aeronautical communications. Embedded systems courses would help with that part of my job, and the security courses match the cybersecurity practices I already apply."
     }
   ],
-  "mobilityNote": "",
+  "mobilityNote": "All three paths are Erasmus+ exchange semesters for my semester 9, in autumn 2028. As an apprentice I need at least 9 weeks abroad, and Altys must agree before I apply.",
   "passions": [
     {
       "title": "Volleyball",

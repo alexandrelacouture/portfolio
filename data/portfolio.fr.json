@@ -196,5 +196,32 @@
       }
     ],
     "learnt": "J’ai découvert toute l’organisation qu’il y a autour d’un tournoi. Avant le jour J, il faut démarcher les magasins pour récupérer des lots et prévoir la quantité de nourriture pour la buvette. Après le dernier match, il faut ranger le gymnase. C’est une partie qu’on oublie souvent, mais sans elle, le gymnase ne peut pas servir pour les événements suivants. La pièce m’a rappelé que pendant l’intégration, chacun doit se sentir libre de dire non, sans être jugé pour ça."
-  }
+  },
+  "mobility": [
+    {
+      "destination": "Cracovie, Pologne - Université AGH",
+      "type": "Semestre d’échange Erasmus+, niveau master",
+      "period": "Automne 2028 (semestre 9 de mon cycle ingénieur)",
+      "where": "Université AGH de Cracovie, faculté d’informatique, d’électronique et de télécommunications, master Electronics and Telecommunications (parcours Networks and Services)",
+      "why": "Le parcours Networks and Services porte entièrement sur les réseaux télécoms. Au semestre d’hiver, je pourrais suivre Optical Networks, Modelling and simulation of networks and services et Introduction to LTE, dans la liste des cours qu’AGH ouvre aux étudiants en échange. Comme je joue au volley, la Pologne a un atout en plus pour moi : son championnat professionnel est un gros championnat, avec des matchs de haut niveau à aller voir.",
+      "employer": "Chez Altys, je configure et je surveille l’infrastructure réseau. Ces cours m’apprendraient comment on conçoit et on modélise un réseau, pas seulement comment on le fait tourner."
+    },
+    {
+      "destination": "Padoue, Italie - Université de Padoue",
+      "type": "Semestre d’échange Erasmus+, niveau master",
+      "period": "Automne 2028 (semestre 9)",
+      "where": "Université de Padoue, département d’ingénierie de l’information, masters Computer Engineering et ICT for Internet and Multimedia (tous deux en anglais)",
+      "why": "Au premier semestre, je pourrais suivre Distributed Systems, Information Security et Wireless Networks, et les étudiants en échange peuvent choisir tous les cours marqués comme ouverts pour eux. L’Italie compte aussi pour moi : le volley y est très développé, et le championnat professionnel italien est l’un des meilleurs du monde. Pour un joueur de volley comme moi, c’est un vrai plus.",
+      "employer": "Chez Altys, je mets en place les sauvegardes des systèmes critiques et j’applique les bonnes pratiques de cybersécurité. Les systèmes distribués et la sécurité sont la suite logique de ce travail. Le cloud est aussi mon point faible, et je veux l’apprendre, pour mes connaissances et pour un futur emploi."
+    },
+    {
+      "destination": "Bucarest, Roumanie - POLITEHNICA Bucarest",
+      "type": "Semestre d’échange Erasmus+, niveau master",
+      "period": "Automne 2028 (semestre 9)",
+      "where": "POLITEHNICA Bucarest, masters en anglais : Parallel and Distributed Computer Systems, Advanced Cybersecurity, Advanced Computing in Embedded Systems",
+      "why": "Je peux choisir mes cours moi-même sur la plateforme Erasmus de l’UPB, même dans une autre faculté. Par exemple : Security Protocols, Distributed and High Performance Computing et Microcontrollers and Embedded Systems.",
+      "employer": "Chez Altys, j’écris aussi des modules en C pour les communications aéronautiques. Les cours de systèmes embarqués m’aideraient pour cette partie de mon travail, et les cours de sécurité rejoignent les pratiques de cybersécurité que j’applique déjà."
+    }
+  ],
+  "mobilityNote": "Les trois pistes sont des semestres d’échange Erasmus+ pour mon semestre 9, à l’automne 2028. En tant qu’apprenti, je dois passer au moins 9 semaines à l’étranger, et Altys doit être d’accord avant que je candidate."
 }
