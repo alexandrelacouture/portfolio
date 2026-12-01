@@ -242,19 +242,31 @@
     }
   ],
   "civic": {
-    "intro": "TODO: your civic engagement in one or two sentences.",
-    "hoursDone": "TODO",
-    "hoursRequired": "",
+    "intro": "At ENSEEIHT, every student has to do 40 hours of civic engagement over the three years. So far I have done 13 hours, mostly as a volunteer for my volleyball club, USRVB in Ramonville.",
+    "hoursDone": "13",
+    "hoursRequired": "40",
     "activities": [
       {
-        "what": "TODO: activity",
-        "when": "TODO: date",
-        "hours": "TODO",
-        "role": "TODO: what you did"
+        "what": "Green de rentrée, volleyball tournament (USRVB)",
+        "when": "6 September 2026",
+        "hours": "5 h",
+        "role": "I set up the courts in the morning and helped put everything away in the evening."
+      },
+      {
+        "what": "Tournoi indoor 26/27, volleyball tournament (USRVB)",
+        "when": "11 November 2026",
+        "hours": "5 h",
+        "role": "From 7 to 9 a.m. I set up the courts and the snack bar. During the day I made croque-monsieurs, and in the evening I put away the equipment and the snack bar."
+      },
+      {
+        "what": "\"Le procès de King-Kong\", interactive play (ENSEEIHT integration week)",
+        "when": "31 August 2026",
+        "hours": "3 h",
+        "role": "An interactive play about abusive hazing, sexist behaviour and sexual violence at student parties. The audience acts as the court and helps judge three cases."
       }
     ],
-    "learnt": "TODO: what it taught you, concretely.",
+    "learnt": "I learnt how much organisation goes into a tournament. Before the day, someone has to ask local shops for prizes and plan how much food the snack bar will need. After the last match, the gym has to be cleaned and put away. People tend to forget this part, but without it the gym cannot be used for the next events. The play reminded me that during integration, everyone must feel free to say no, without being judged for it.",
     "photo": "",
-    "photoTodo": "TODO: a photo of one of these activities"
+    "photoTodo": ""
   }
 }

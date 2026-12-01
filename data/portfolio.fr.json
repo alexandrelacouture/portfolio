@@ -172,5 +172,29 @@
       "title": "Mangas",
       "text": "Je lis des mangas depuis l’âge de 7 ans. J’ai commencé à la médiathèque, et aujourd’hui j’ai ma propre collection de mangas. Mes préférés sont Haikyu, un manga de volley, ainsi que les mangas de l’auteur Naoki Urasawa, qui sont pleins de mystère."
     }
-  ]
+  ],
+  "civic": {
+    "intro": "À l’ENSEEIHT, chaque étudiant doit faire 40 heures d’engagement citoyen sur les trois ans. J’en ai fait 13 h pour l’instant, surtout comme bénévole dans mon club de volley, l’USRVB à Ramonville.",
+    "activities": [
+      {
+        "what": "Green de rentrée, tournoi de volley (USRVB)",
+        "when": "6 septembre 2026",
+        "hours": "5 h",
+        "role": "J’ai installé les terrains le matin et aidé à tout ranger le soir."
+      },
+      {
+        "what": "Tournoi indoor 26/27, tournoi de volley (USRVB)",
+        "when": "11 novembre 2026",
+        "hours": "5 h",
+        "role": "De 7 à 9 h, j’ai installé les terrains et la buvette. Pendant la journée, j’ai préparé des croque-monsieurs, et le soir j’ai rangé le matériel et la buvette."
+      },
+      {
+        "what": "« Le procès de King-Kong », pièce de théâtre interactive (semaine d’intégration de l’ENSEEIHT)",
+        "when": "31 août 2026",
+        "hours": "3 h",
+        "role": "Une pièce sur le bizutage abusif, les comportements sexistes et les violences sexuelles en soirée étudiante. Le public joue le rôle du tribunal et aide à juger trois cas."
+      }
+    ],
+    "learnt": "J’ai découvert toute l’organisation qu’il y a autour d’un tournoi. Avant le jour J, il faut démarcher les magasins pour récupérer des lots et prévoir la quantité de nourriture pour la buvette. Après le dernier match, il faut ranger le gymnase. C’est une partie qu’on oublie souvent, mais sans elle, le gymnase ne peut pas servir pour les événements suivants. La pièce m’a rappelé que pendant l’intégration, chacun doit se sentir libre de dire non, sans être jugé pour ça."
+  }
 }
