@@ -1,0 +1,166 @@
+{
+  "_readme": "Version française. Même structure que portfolio.json, mais seulement les textes traduits. Un texte absent ici s'affiche en anglais. Le brouillon (TODO) ne compte que l'anglais : écrivez d'abord dans portfolio.json.",
+  "person": {
+    "headline": "Élève ingénieur à l’ENSEEIHT en apprentissage · Apprenti ingénieur systèmes, réseaux et développement chez Altys Technologies",
+    "location": "Toulouse, France",
+    "uvp": "Je fais tourner des réseaux et des systèmes critiques pour l’aéronautique, des sauvegardes à la supervision, et l’ENSEEIHT me donne le bagage d’ingénieur pour les concevoir, pas seulement les exploiter.",
+    "languages": "Français (langue maternelle) · Anglais (B2) · Espagnol (A2)"
+  },
+  "welcome": {
+    "future": [
+      {
+        "term": "Court terme (6-12 mois)",
+        "text": "Monter un labo perso pour apprendre les conteneurs et le cloud : stocker les vidéos de mes anciens matchs de volley dans des conteneurs (Docker), les regarder depuis mon téléphone grâce à un lecteur vidéo auto-hébergé, faire tourner le tout sur un petit cluster Kubernetes dans une machine virtuelle VMware, et sauvegarder les vidéos automatiquement. Ce sont les compétences que demande le poste Airbus et que je n’ai pas encore."
+      },
+      {
+        "term": "Moyen terme (2027-2029)",
+        "text": "D’ici la fin de mon apprentissage, je veux prendre en charge en autonomie une partie d’un projet client chez Altys, et améliorer l’infrastructure réseau de l’entreprise. Pour ma 3e année à l’ENSEEIHT, j’hésite entre deux spécialités : Systèmes embarqués et IoT critique, et Infrastructure Big Data et IoT."
+      },
+      {
+        "term": "Long terme (après 2029)",
+        "text": "Je vise un poste comme Ingénieur Intégration & Validation de Plateformes IT chez Airbus Defence and Space : intégrer et livrer les plateformes IT sécurisées des segments sol, pour les satellites et la défense. C’est l’offre présentée dans mon onglet Carrière."
+      }
+    ],
+    "pitch": {
+      "note": "Mon pitch de 3 minutes : aujourd’hui, mon parcours, mon avenir."
+    },
+    "intro": "Je suis Alexandre Lacouture, élève ingénieur en 1re année à l’ENSEEIHT, à Toulouse, en apprentissage dans le département Sciences du Numérique. J’alterne entre l’école et Altys Technologies, une petite entreprise qui conçoit des systèmes de communication, de navigation et de surveillance pour l’aéronautique, où je travaille sur les réseaux, les systèmes critiques et le logiciel.",
+    "now": "Je suis en 1re année à l’ENSEEIHT (2026-2029) et apprenti ingénieur systèmes, réseaux et développement chez Altys Technologies. Je configure et supervise le réseau, je mets en place des sauvegardes pour les systèmes critiques et j’écris des modules en C pour les communications aéronautiques. En ce moment, j’écris des scripts DXL sous IBM DOORS pour extraire automatiquement des exigences.",
+    "past": "Ce qui m’a d’abord attiré vers l’informatique, ce sont les hackers dans les films. Je n’avais pas de vraies bases au lycée, alors j’ai commencé par un BTS SNIR au lycée Pierre-Paul Riquet (2022-2024). C’est là que j’ai accroché : programmer en C++ orienté objet et m’en servir pour piloter des cartes Arduino, pour que le code agisse sur le monde réel. Après un stage de support informatique au CNRS en 2023, j’ai commencé une licence Sciences pour l’Ingénieur au CNAM en octobre 2024, mais j’ai dû l’arrêter en décembre faute d’alternance. Je l’ai recommencée en octobre 2025, cette fois en apprentissage chez Altys, puis j’ai intégré l’ENSEEIHT en 2026. J’ai choisi l’apprentissage pour avoir tôt une vraie expérience professionnelle, et parce que j’apprends mieux quand je peux mettre un cours en pratique la semaine suivante."
+  },
+  "projects": {
+    "specialty": {
+      "title": "La spécialité que je vise"
+    },
+    "featured": {
+      "name": "Un réseau « d’entreprise » sur machines virtuelles",
+      "tagline": "Je construis pas à pas le réseau d’une petite entreprise sur des machines virtuelles (VM) : un réseau privé, une zone publique avec un serveur web, puis le routage, un pare-feu et des services réseau.",
+      "context": "Projet de l’ENSEEIHT pour le cours « Protocoles de l’Internet », en 1re année, commencé ce semestre. La plus grande partie est individuelle, certaines parties se font en groupe de 3.",
+      "problem": "Une entreprise a besoin de deux réseaux séparés. Le réseau privé reste caché de l’extérieur. La DMZ (zone démilitarisée) est une zone publique pour les services accessibles à tous, comme le site web. Mon objectif est de comprendre les principaux protocoles d’Internet en construisant ce réseau moi-même.",
+      "what": [
+        "Un réseau privé avec son propre plan d’adressage, testé avec ping.",
+        "Une DMZ avec un serveur web Apache.",
+        "Une VM routeur placée entre les deux réseaux, prête pour l’étape du routage."
+      ],
+      "stack": [
+        "VMware Workstation Pro",
+        "Lubuntu 26.04 (3 VM)",
+        "Apache2",
+        "Ligne de commande Linux"
+      ],
+      "role": "La première partie est individuelle. J’ai créé 3 VM : un poste du réseau privé, le serveur web de la DMZ et un routeur entre les deux. J’ai d’abord choisi Ubuntu 26.04, mais mon PC ne faisait pas tourner les 3 VM en même temps. Je suis passé à Lubuntu 26.04, une version plus légère, et le sujet demande justement un système assez léger pour faire tourner 3 ou 4 VM. La connexion avec les réseaux des autres étudiants se fera en groupe de 3.",
+      "status": "Les étapes 1.1 et 1.2 sont terminées : le réseau privé et la DMZ fonctionnent, et le serveur web affiche pour l’instant la page par défaut d’Apache.",
+      "next": [
+        "Relier le réseau privé et la DMZ par le routeur.",
+        "Avec mon groupe, relier nos réseaux, puis ajouter la traduction d’adresses (NAT) et un pare-feu avec iptables.",
+        "Ajouter l’adressage automatique (DHCP), un reverse proxy et un serveur de noms (DNS)."
+      ],
+      "learnt": "J’ai appris à configurer une interface réseau en ligne de commande, ce que je n’avais jamais vraiment fait avant. J’ai aussi appris à choisir mes outils en fonction de mon matériel, et pas seulement de mes habitudes.",
+      "results": "3 VM qui tournent en même temps sur mon PC, les deux réseaux testés avec ping, et un serveur web Apache qui tourne dans la DMZ.",
+      "pipeline": [
+        "Réseau privé et DMZ",
+        "Routage et interconnexion du groupe",
+        "NAT et pare-feu",
+        "DHCP, reverse proxy et DNS"
+      ],
+      "images": [
+        {
+          "caption": "Figure 1 - Le réseau de l’entreprise : réseau privé, routeur et DMZ"
+        },
+        {
+          "caption": "Figure 2 - La preuve que ça fonctionne"
+        }
+      ],
+      "repo": "Le rapport de groupe (git ou wiki, comme le demande le cours) sera publié à la fin du projet."
+    }
+  },
+  "career": {
+    "apprenticeship": {
+      "role": "Apprenti ingénieur systèmes, réseaux et développement",
+      "period": "Septembre 2026 - septembre 2029 (chez Altys depuis octobre 2025)",
+      "about": "Altys Technologies est une entreprise d’ingénierie toulousaine, fondée en 2000, qui conçoit des systèmes de communication, de navigation et de surveillance (CNS), logiciels et matériels, pour l’aéronautique : aéroports, compagnies aériennes, constructeurs d’avions et d’avionique, organismes de gestion du trafic aérien. C’est une petite équipe d’une quinzaine de personnes, avec une filiale à Miami.",
+      "missions": [
+        "Je participe à l’organisation, à la configuration et à la supervision de l’infrastructure réseau de l’entreprise.",
+        "Je mets en œuvre des solutions de sauvegarde pour les systèmes critiques et les bases de données.",
+        "Je développe des modules en C pour les communications aéronautiques et je les intègre dans des systèmes existants.",
+        "Je conçois et j’exécute des tests élémentaires et fonctionnels.",
+        "J’applique les bonnes pratiques de cybersécurité et les normes qualité RTCA DO-278 / EUROCAE ED-109.",
+        "Je rédige de la documentation technique et je participe aux réunions internes et avec le client."
+      ],
+      "missionsNote": "En ce moment, j’écris des scripts DXL sous IBM DOORS (le langage de script propre à DOORS, proche du C) qui extraient automatiquement les exigences selon les paramètres demandés par nos ingénieurs."
+    },
+    "jobAd": {
+      "title": "Ingénieur Intégration & Validation de Plateformes IT (H/F)",
+      "location": "Toulouse, France",
+      "date": "25 novembre 2026 (référence JR10449106, publiée le 6 novembre 2026)",
+      "why": "Ce poste est la suite logique de mon apprentissage. Chez Altys, je déploie déjà des serveurs, je documente des procédures d’installation et je teste du logiciel ; chez Airbus Defence and Space, je ferais la même chose pour les plateformes IT sécurisées des segments sol, pour le spatial et la défense. L’offre indique qu’il peut mener à architecte IT ou chef de projet IT, et c’est la direction que je veux prendre.",
+      "match": [
+        {
+          "need": "Intégrer et vérifier des infrastructures IT",
+          "me": "J’ai déployé et configuré seul des serveurs CentOS et Ubuntu, et piloté le déploiement d’une migration chez Altys."
+        },
+        {
+          "need": "Manuels d’installation et procédures de test",
+          "me": "J’ai documenté des procédures d’installation (serveurs, comptes collaborateurs sur le contrôleur de domaine) et je teste les modules C que je développe."
+        },
+        {
+          "need": "Gestion des exigences",
+          "me": "J’écris des scripts DXL sous IBM DOORS qui extraient les exigences, et je travaille selon les normes DO-278 / ED-109."
+        },
+        {
+          "need": "Réseaux (routage, firewall)",
+          "me": "Modèle OSI, TCP/UDP et routage ; j’ai rétabli notre contrôleur de domaine en ajoutant des règles d’adresses IP sur le firewall."
+        },
+        {
+          "need": "Conteneurs, Kubernetes, cloud",
+          "me": "Pas encore : dans les 12 prochains mois, je monte un labo perso (Docker, un petit cluster Kubernetes, des sauvegardes automatiques) pour l’apprendre."
+        }
+      ]
+    },
+    "documents": [
+      {
+        "label": "CV",
+        "file": "assets/docs/cv-fr.pdf"
+      },
+      {
+        "label": "Lettre de motivation",
+        "file": "assets/docs/lettre-fr.pdf"
+      },
+      {
+        "label": "L’offre d’emploi",
+        "file": "assets/docs/job-ad.pdf"
+      }
+    ],
+    "linkedin": {
+      "check": "Poste actuel : Engineering Assistant - Apprenticeship chez Altys Technologies · titre = la même proposition de valeur que sur ce site"
+    },
+    "interviewGuide": [
+      "À quoi ressemble une semaine type dans votre poste ?",
+      "Parmi les compétences de cette offre, lesquelles comptent vraiment au quotidien, et lesquelles sont un plus ?",
+      "Comment êtes-vous passé de vos études à ce poste ?",
+      "Que feriez-vous à ma place pendant les 12 prochains mois ?",
+      "À qui d’autre devrais-je parler ?"
+    ]
+  },
+  "passions": [
+    {
+      "title": "Volley",
+      "text": "Je joue depuis mes 9 ans. Aujourd’hui, je m’entraîne deux fois par semaine à l’USRVB de Ramonville, au niveau pré-national, au poste de réceptionneur-attaquant. En 2025, j’ai gagné le Tournoi du Hamac avec des amis.",
+      "says": "Le volley m’a appris l’esprit d’équipe et l’écoute des autres, deux choses qui me servent chaque jour au travail."
+    },
+    {
+      "title": "Échecs",
+      "text": "De 7 à 12 ans, j’ai joué aux échecs en compétition, notamment au Championnat de France Jeunes et à des opens internationaux.",
+      "says": "Les échecs m’ont appris à respecter les délais et à décomposer un problème complexe avant de le résoudre."
+    },
+    {
+      "title": "Jeux vidéo",
+      "text": "Depuis environ deux ans, je joue sérieusement à des jeux indépendants : Celeste, Hollow Knight, Hollow Knight: Silksong et The Binding of Isaac.",
+      "says": "Ce sont des jeux exigeants : on échoue cent fois avant de passer un niveau, alors ils m’ont appris la patience et la persévérance. Ils ont aussi inspiré l’univers de ce portfolio, un royaume souterrain à explorer."
+    },
+    {
+      "title": "Mangas",
+      "text": "Je lis des mangas depuis l’âge de 7 ans. J’ai commencé à la médiathèque, et aujourd’hui j’ai ma propre collection de mangas. Mes préférés sont Haikyu, un manga de volley, ainsi que les mangas de l’auteur Naoki Urasawa, qui sont pleins de mystère."
+    }
+  ]
+}

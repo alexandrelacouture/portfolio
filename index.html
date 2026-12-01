@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexandre Lacouture — e-Portfolio</title>
+  <meta name="description" content="Alexandre Lacouture — engineering student at ENSEEIHT, apprenticeship track. E-portfolio: projects, career, mobility, passions and civic engagement.">
+  <meta name="theme-color" content="#06080d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&amp;family=Cinzel:wght@500;600;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#welcome">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+  </svg>
+
+  <canvas id="spores" aria-hidden="true"></canvas>
+
+  <div class="switches">
+    <div class="lang-sel">
+      <label for="langSelect" class="sr-only" id="langLabel">Language</label>
+      <select id="langSelect">
+        <option value="en" lang="en">EN</option>
+        <option value="fr" lang="fr">FR</option>
+      </select>
+      <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg>
+    </div>
+    <div class="lang theme" id="themeGroup" role="group" aria-label="Colour theme">
+      <button type="button" data-theme-set="dark" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span class="tl">Dark</span></button>
+      <button type="button" data-theme-set="light" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tl">Light</span></button>
+    </div>
+  </div>
+
+  <header class="bar" id="bar">
+    <a class="bar-name" href="#top">Alexandre Lacouture</a>
+    <div class="bar-right">
+      <span class="depth" id="depth" aria-hidden="true">0 m</span>
+      <button type="button" class="map-btn" id="mapBtn" aria-haspopup="dialog" aria-controls="map">Map</button>
+    </div>
+  </header>
+
+  <nav class="gauge" id="gauge" aria-label="Portfolio sections"></nav>
+
+  <main id="world"></main>
+
+  <div class="map" id="map" role="dialog" aria-modal="true" aria-labelledby="map-h" hidden>
+    <div class="map-in">
+      <button type="button" class="map-close" id="mapClose" aria-label="Close the map">×</button>
+      <h2 id="map-h">Map of the depths</h2>
+      <div id="mapBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
