@@ -58,7 +58,7 @@
         "With my group, connect our networks, then add address translation (NAT) and a firewall with iptables.",
         "Add automatic addressing (DHCP), a reverse proxy and a name server (DNS)."
       ],
-      "learnt": "I learnt to configure a network interface on the command line, something I had never really done before. I also learnt to choose my tools according to my hardware, not only according to my habits.",
+      "learnt": "I learnt to configure a network interface on the command line, something I had never really done before. I also learnt to check what my hardware can handle before I choose my tools.",
       "results": "3 VMs running at the same time on my laptop, both networks tested with ping, and an Apache web server running in the DMZ.",
       "pipeline": [
         "Private network and DMZ",
@@ -159,11 +159,11 @@
     },
     "interviews": [
       {
-        "who": "TODO: name and job title of the professional",
-        "company": "TODO: company",
-        "date": "TODO: date of the interview",
-        "why": "TODO: why you chose this person (link to the job ad)",
-        "learnt": "TODO: what they taught you — and what you changed because of it"
+        "who": "A DevOps engineer (he asked to stay anonymous)",
+        "company": "Capgemini",
+        "date": "1 December 2026, written exchange on My Job Glasses",
+        "why": "He did his bachelor and his master in information system architecture as an apprentice, the same path I am taking, and he now works in DevOps, close to the job in my ad.",
+        "learnt": "His team works in two-week Scrum sprints, with a weekly meeting with the users and another one with the tech lead. For a DevOps engineer, he puts automation (Ansible or Terraform) and CI/CD (Jenkins or GitLab) first, with patience, organisation and open-mindedness. His advice on AI struck me: use it to save time, but as an apprentice, do things by hand first, or you never learn the standards. This confirms that my apprenticeship is the right place to build real skills, and it gives me two tools to learn next: Ansible and GitLab CI."
       },
       {
         "who": "TODO: name and job title of the professional",

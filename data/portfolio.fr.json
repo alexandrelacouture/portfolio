@@ -55,7 +55,7 @@
         "Avec mon groupe, relier nos réseaux, puis ajouter la traduction d’adresses (NAT) et un pare-feu avec iptables.",
         "Ajouter l’adressage automatique (DHCP), un reverse proxy et un serveur de noms (DNS)."
       ],
-      "learnt": "J’ai appris à configurer une interface réseau en ligne de commande, ce que je n’avais jamais vraiment fait avant. J’ai aussi appris à choisir mes outils en fonction de mon matériel, et pas seulement de mes habitudes.",
+      "learnt": "J’ai appris à configurer une interface réseau en ligne de commande, ce que je n’avais jamais vraiment fait avant. J’ai aussi appris à vérifier ce que mon matériel peut supporter avant de choisir mes outils.",
       "results": "3 VM qui tournent en même temps sur mon PC, les deux réseaux testés avec ping, et un serveur web Apache qui tourne dans la DMZ.",
       "pipeline": [
         "Réseau privé et DMZ",
@@ -140,6 +140,16 @@
       "Comment êtes-vous passé de vos études à ce poste ?",
       "Que feriez-vous à ma place pendant les 12 prochains mois ?",
       "À qui d’autre devrais-je parler ?"
+    ],
+    "interviews": [
+      {
+        "who": "Un ingénieur DevOps (il a demandé à rester anonyme)",
+        "company": "Capgemini",
+        "date": "1er décembre 2026, échange écrit sur My Job Glasses",
+        "why": "Il a fait sa licence et son master en architecture des systèmes d’information en alternance, le même chemin que moi, et il travaille aujourd’hui en DevOps, un métier proche de celui de mon offre.",
+        "learnt": "Son équipe travaille en sprints Scrum de deux semaines, avec une réunion par semaine avec les utilisateurs et une autre avec le tech lead. Pour un ingénieur DevOps, il met en premier l’automatisation (Ansible ou Terraform) et la CI/CD (Jenkins ou GitLab), avec la patience, l’organisation et l’ouverture d’esprit. Son conseil sur l’IA m’a marqué : l’utiliser pour gagner du temps, mais en tant qu’apprenti, faire d’abord les choses à la main, sinon on n’apprend jamais les bonnes pratiques. Cela me confirme que mon apprentissage est le bon endroit pour construire de vraies compétences, et cela me donne deux outils à apprendre ensuite : Ansible et GitLab CI."
+      },
+      {}
     ]
   },
   "passions": [
