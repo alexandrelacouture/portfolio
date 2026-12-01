@@ -315,8 +315,8 @@ const BUILD = {
       tab(`<h3>${T().did}</h3><div class="scroll"><table class="stack"><thead><tr><th scope="col">${T().activity}</th><th scope="col">${T().when}</th><th scope="col">${T().hours}</th><th scope="col">${T().role}</th></tr></thead>
         <tbody>${c.activities.map((a) => `<tr><td>${txt(a.what)}</td><td>${txt(a.when, true)}</td><td>${txt(a.hours, true)}</td><td>${txt(a.role)}</td></tr>`).join('')}</tbody></table></div>`, 'wide'),
       tab(`<h3>${T().taught}</h3><p>${txt(c.learnt)}</p>`),
-      tab(`<h3>${T().pictures}</h3>${photo(c.photo, c.photoTodo, T().civicAlt)}`)
-    ];
+      (c.photo || c.photoTodo) ? tab(`<h3>${T().pictures}</h3>${photo(c.photo, c.photoTodo, T().civicAlt)}`) : ''
+    ].filter(Boolean);
   }
 };
 
