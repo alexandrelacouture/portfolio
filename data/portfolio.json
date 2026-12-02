@@ -68,28 +68,25 @@
       ],
       "images": [
         {
-          "src": "",
-          "todo": "TODO: Figure 1 - the network diagram (Alexandre sends his drawing and addressing plan tonight)",
-          "caption": "Figure 1 - The network of the company: private network, router and DMZ"
+          "src": "assets/photos/network-diagram.png",
+          "todo": "",
+          "caption": "Figure 1 - The network of the company: private network, router and DMZ",
+          "alt": "Network diagram: the client VM in the private network 192.168.1.128/25, the router (192.168.1.148 and 192.168.1.20) and the Apache2 web server 192.168.1.10 in the DMZ 192.168.1.0/25"
         },
         {
-          "src": "",
-          "todo": "TODO: Figure 2 - a screenshot that shows it works (a ping or the Apache page)",
-          "caption": "Figure 2 - Proof that it works"
+          "src": "assets/photos/ping-test.png",
+          "todo": "",
+          "caption": "Figure 2 - Proof that it works",
+          "alt": "Terminal: ping -c 4 192.168.1.10 from the client, 4 packets sent, 4 received, 0% packet loss, TTL 63"
         }
       ],
       "repo": "The group report (git or wiki, as the course asks) will be published at the end of the project."
     },
     "specialty": {
       "title": "The specialty I'm aiming for",
-      "text": "TODO: the N7 specialty you are aiming for, what it is in plain words, and why it fits you."
+      "text": "The specialty I'm aiming for is infrastructure and networks, with a focus on the cloud. In plain words, it means designing, building and running the networks, servers and cloud services that a company's applications depend on. At ENSEEIHT it matches the Infrastructure, Big Data and IoT track, with courses on operator networks, infrastructure services and networks for IoT. I will build it during my semester 9 abroad instead, with master courses such as Distributed Systems, Information Security or Distributed and High Performance Computing. I chose it because it is the field of the job I am aiming for: IT platform integration engineer first, then IT architect."
     },
-    "others": [
-      {
-        "name": "TODO: other project",
-        "text": "TODO: one or two sentences."
-      }
-    ]
+    "others": []
   },
   "career": {
     "apprenticeship": {
@@ -166,11 +163,11 @@
         "learnt": "His team works in two-week Scrum sprints, with a weekly meeting with the users and another one with the tech lead. For a DevOps engineer, he puts automation (Ansible or Terraform) and CI/CD (Jenkins or GitLab) first, with patience, organisation and open-mindedness. His advice on AI struck me: use it to save time, but as an apprentice, do things by hand first, or you never learn the standards. This confirms that my apprenticeship is the right place to build real skills, and it gives me two tools to learn next: Ansible and GitLab CI."
       },
       {
-        "who": "TODO: name and job title of the professional",
-        "company": "TODO: company",
-        "date": "TODO: date of the interview",
-        "why": "TODO: why you chose this person",
-        "learnt": "TODO: what they taught you — and what you changed because of it"
+        "who": "Damien Wyart, SRE / DevOps (infrastructure engineer)",
+        "company": "Dataiku",
+        "date": "1 December 2026, written exchange on My Job Glasses",
+        "why": "He runs and improves a large cloud-based infrastructure after an engineering school, which is close to the job I am aiming for. He also mentors young people, so I wanted his advice for apprentices.",
+        "learnt": "In his company, infrastructure engineers do both DevOps and SRE work, so there is no typical week, only a mix of small tasks and long projects. He says the job needs a wide base: systems, development, networking, security and cloud automation, plus a global vision, autonomy and calm during incidents. For him, the cloud won because of speed and automation: you can start 500 virtual machines in a few minutes and drive everything from code. Like my first interview, he warned me not to skip the basics because of AI. So I will build a personal project from end to end, from the spec to the deployment, on a cloud platform, to work on my weak point."
       }
     ],
     "interviewGuide": [
@@ -183,8 +180,8 @@
   },
   "mobility": [
     {
-      "destination": "Kraków, Poland - AGH University",
-      "code": "PL",
+      "destination": "AGH University of Krakow",
+      "code": "Kraków, Poland",
       "type": "Erasmus+ exchange semester, master level",
       "period": "Autumn 2028 (semester 9 of my engineering degree)",
       "where": "AGH University of Krakow, Faculty of Computer Science, Electronics and Telecommunications, master Electronics and Telecommunications (Networks and Services track)",
@@ -192,8 +189,8 @@
       "employer": "At Altys I configure and monitor the network infrastructure. These courses would teach me how networks are designed and modelled, not only how they are run."
     },
     {
-      "destination": "Padua, Italy - University of Padova",
-      "code": "IT",
+      "destination": "University of Padova",
+      "code": "Padua, Italy",
       "type": "Erasmus+ exchange semester, master level",
       "period": "Autumn 2028 (semester 9)",
       "where": "University of Padova, Department of Information Engineering, masters Computer Engineering and ICT for Internet and Multimedia (both in English)",
@@ -201,8 +198,8 @@
       "employer": "At Altys I set up backups for critical systems and apply cybersecurity best practices. Distributed systems and security are the next step for this work. Cloud is also my weak point, and I want to learn it, both for my own knowledge and for a future job."
     },
     {
-      "destination": "Bucharest, Romania - POLITEHNICA Bucharest",
-      "code": "RO",
+      "destination": "POLITEHNICA Bucharest",
+      "code": "Bucharest, Romania",
       "type": "Erasmus+ exchange semester, master level",
       "period": "Autumn 2028 (semester 9)",
       "where": "POLITEHNICA Bucharest, masters taught in English: Parallel and Distributed Computer Systems, Advanced Cybersecurity, Advanced Computing in Embedded Systems",
@@ -236,7 +233,7 @@
     {
       "title": "Manga",
       "text": "I have been reading manga since I was 7 years old. I started at the library, and today I have my own manga collection. My favourites are Haikyu, a volleyball manga, and the manga by Naoki Urasawa, which are full of mystery.",
-      "says": "TODO: what manga taught me (Alexandre is looking for an idea)",
+      "says": "Manga kept me reading, in a different way from classic books without pictures, and it helps me discover a culture and a way of life that are different from the Western one.",
       "photo": "assets/photos/manga-shelf.jpg",
       "photoTodo": ""
     }

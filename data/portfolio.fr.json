@@ -30,7 +30,8 @@
   },
   "projects": {
     "specialty": {
-      "title": "La spécialité que je vise"
+      "title": "La spécialité que je vise",
+      "text": "La spécialité que je vise est l’infrastructure et les réseaux, avec une orientation cloud. En mots simples, il s’agit de concevoir, construire et faire fonctionner les réseaux, les serveurs et les services cloud dont dépendent les applications d’une entreprise. À l’ENSEEIHT, elle correspond au parcours Infrastructure Big Data et IoT, avec des cours sur les réseaux d’opérateurs, les services d’infrastructure et les réseaux pour l’IoT. Je la construirai plutôt pendant mon semestre 9 à l’étranger, avec des cours de master comme Distributed Systems, Information Security ou Distributed and High Performance Computing. Je l’ai choisie parce que c’est le domaine du métier que je vise : d’abord ingénieur intégration de plateforme IT, puis architecte IT."
     },
     "featured": {
       "name": "Un réseau « d’entreprise » sur machines virtuelles",
@@ -65,10 +66,12 @@
       ],
       "images": [
         {
-          "caption": "Figure 1 - Le réseau de l’entreprise : réseau privé, routeur et DMZ"
+          "caption": "Figure 1 - Le réseau de l’entreprise : réseau privé, routeur et DMZ",
+          "alt": "Schéma du réseau : la VM client dans le réseau privé 192.168.1.128/25, le routeur (192.168.1.148 et 192.168.1.20) et le serveur web Apache2 192.168.1.10 dans la DMZ 192.168.1.0/25"
         },
         {
-          "caption": "Figure 2 - La preuve que ça fonctionne"
+          "caption": "Figure 2 - La preuve que ça fonctionne",
+          "alt": "Terminal : ping -c 4 192.168.1.10 depuis le client, 4 paquets envoyés, 4 reçus, 0 % de perte, TTL 63"
         }
       ],
       "repo": "Le rapport de groupe (git ou wiki, comme le demande le cours) sera publié à la fin du projet."
@@ -149,7 +152,13 @@
         "why": "Il a fait sa licence et son master en architecture des systèmes d’information en alternance, le même chemin que moi, et il travaille aujourd’hui en DevOps, un métier proche de celui de mon offre.",
         "learnt": "Son équipe travaille en sprints Scrum de deux semaines, avec une réunion par semaine avec les utilisateurs et une autre avec le tech lead. Pour un ingénieur DevOps, il met en premier l’automatisation (Ansible ou Terraform) et la CI/CD (Jenkins ou GitLab), avec la patience, l’organisation et l’ouverture d’esprit. Son conseil sur l’IA m’a marqué : l’utiliser pour gagner du temps, mais en tant qu’apprenti, faire d’abord les choses à la main, sinon on n’apprend jamais les bonnes pratiques. Cela me confirme que mon apprentissage est le bon endroit pour construire de vraies compétences, et cela me donne deux outils à apprendre ensuite : Ansible et GitLab CI."
       },
-      {}
+      {
+        "who": "Damien Wyart, SRE / DevOps (ingénieur infrastructures informatiques)",
+        "company": "Dataiku",
+        "date": "1er décembre 2026, échange écrit sur My Job Glasses",
+        "why": "Il fait fonctionner et évoluer une grande infrastructure basée sur le cloud après une école d’ingénieurs, ce qui est proche du métier que je vise. Il accompagne aussi des jeunes, alors je voulais ses conseils pour un apprenti.",
+        "learnt": "Dans son entreprise, les ingénieurs infrastructure font à la fois du DevOps et du SRE : il n’y a donc pas de semaine type, mais un mélange de petites tâches et de longs projets. Pour lui, le métier demande une base large : systèmes, développement, réseaux, sécurité et automatisation cloud, avec une vision globale, de l’autonomie et du calme pendant les incidents. Selon lui, le cloud s’est imposé grâce à sa rapidité et à l’automatisation : on peut lancer 500 machines virtuelles en quelques minutes et piloter toute l’infrastructure par du code. Comme mon premier interlocuteur, il m’a conseillé de ne pas négliger les bases à cause de l’IA. Je vais donc mener un projet personnel de bout en bout, de la spécification au déploiement, sur une plateforme cloud, pour travailler mon point faible."
+      }
     ]
   },
   "passions": [
@@ -170,7 +179,8 @@
     },
     {
       "title": "Mangas",
-      "text": "Je lis des mangas depuis l’âge de 7 ans. J’ai commencé à la médiathèque, et aujourd’hui j’ai ma propre collection de mangas. Mes préférés sont Haikyu, un manga de volley, ainsi que les mangas de l’auteur Naoki Urasawa, qui sont pleins de mystère."
+      "text": "Je lis des mangas depuis l’âge de 7 ans. J’ai commencé à la médiathèque, et aujourd’hui j’ai ma propre collection de mangas. Mes préférés sont Haikyu, un manga de volley, ainsi que les mangas de l’auteur Naoki Urasawa, qui sont pleins de mystère.",
+      "says": "Le manga m’a permis de continuer à lire, d’une façon différente des livres classiques sans images, et il m’aide à découvrir une culture et une façon de vivre différentes de celles de l’Occident."
     }
   ],
   "civic": {
@@ -199,28 +209,31 @@
   },
   "mobility": [
     {
-      "destination": "Cracovie, Pologne - Université AGH",
+      "destination": "Université AGH de Cracovie",
       "type": "Semestre d’échange Erasmus+, niveau master",
       "period": "Automne 2028 (semestre 9 de mon cycle ingénieur)",
       "where": "Université AGH de Cracovie, faculté d’informatique, d’électronique et de télécommunications, master Electronics and Telecommunications (parcours Networks and Services)",
       "why": "Le parcours Networks and Services porte entièrement sur les réseaux télécoms. Au semestre d’hiver, je pourrais suivre Optical Networks, Modelling and simulation of networks and services et Introduction to LTE, dans la liste des cours qu’AGH ouvre aux étudiants en échange. Comme je joue au volley, la Pologne a un atout en plus pour moi : son championnat professionnel est un gros championnat, avec des matchs de haut niveau à aller voir.",
-      "employer": "Chez Altys, je configure et je surveille l’infrastructure réseau. Ces cours m’apprendraient comment on conçoit et on modélise un réseau, pas seulement comment on le fait tourner."
+      "employer": "Chez Altys, je configure et je surveille l’infrastructure réseau. Ces cours m’apprendraient comment on conçoit et on modélise un réseau, pas seulement comment on le fait tourner.",
+      "code": "Cracovie, Pologne"
     },
     {
-      "destination": "Padoue, Italie - Université de Padoue",
+      "destination": "Université de Padoue",
       "type": "Semestre d’échange Erasmus+, niveau master",
       "period": "Automne 2028 (semestre 9)",
       "where": "Université de Padoue, département d’ingénierie de l’information, masters Computer Engineering et ICT for Internet and Multimedia (tous deux en anglais)",
       "why": "Au premier semestre, je pourrais suivre Distributed Systems, Information Security et Wireless Networks, et les étudiants en échange peuvent choisir tous les cours marqués comme ouverts pour eux. L’Italie compte aussi pour moi : le volley y est très développé, et le championnat professionnel italien est l’un des meilleurs du monde. Pour un joueur de volley comme moi, c’est un vrai plus.",
-      "employer": "Chez Altys, je mets en place les sauvegardes des systèmes critiques et j’applique les bonnes pratiques de cybersécurité. Les systèmes distribués et la sécurité sont la suite logique de ce travail. Le cloud est aussi mon point faible, et je veux l’apprendre, pour mes connaissances et pour un futur emploi."
+      "employer": "Chez Altys, je mets en place les sauvegardes des systèmes critiques et j’applique les bonnes pratiques de cybersécurité. Les systèmes distribués et la sécurité sont la suite logique de ce travail. Le cloud est aussi mon point faible, et je veux l’apprendre, pour mes connaissances et pour un futur emploi.",
+      "code": "Padoue, Italie"
     },
     {
-      "destination": "Bucarest, Roumanie - POLITEHNICA Bucarest",
+      "destination": "POLITEHNICA Bucarest",
       "type": "Semestre d’échange Erasmus+, niveau master",
       "period": "Automne 2028 (semestre 9)",
       "where": "POLITEHNICA Bucarest, masters en anglais : Parallel and Distributed Computer Systems, Advanced Cybersecurity, Advanced Computing in Embedded Systems",
       "why": "Je peux choisir mes cours moi-même sur la plateforme Erasmus de l’UPB, même dans une autre faculté. Par exemple : Security Protocols, Distributed and High Performance Computing et Microcontrollers and Embedded Systems.",
-      "employer": "Chez Altys, j’écris aussi des modules en C pour les communications aéronautiques. Les cours de systèmes embarqués m’aideraient pour cette partie de mon travail, et les cours de sécurité rejoignent les pratiques de cybersécurité que j’applique déjà."
+      "employer": "Chez Altys, j’écris aussi des modules en C pour les communications aéronautiques. Les cours de systèmes embarqués m’aideraient pour cette partie de mon travail, et les cours de sécurité rejoignent les pratiques de cybersécurité que j’applique déjà.",
+      "code": "Bucarest, Roumanie"
     }
   ],
   "mobilityNote": "Les trois pistes sont des semestres d’échange Erasmus+ pour mon semestre 9, à l’automne 2028. En tant qu’apprenti, je dois passer au moins 9 semaines à l’étranger, et Altys doit être d’accord avant que je candidate."

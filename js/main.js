@@ -98,7 +98,7 @@ function txt(s, inline = false) {
 }
 const link = (url, label) => (isTodo(url) ? todoBox(url, true) : `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`);
 const photo = (src, todo, alt, cls = 'ph-frame', cap = '') => (src
-  ? `<figure class="ph ${cls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`
+  ? `<figure class="ph ${cls}">${cap ? `<a class="ph-zoom" href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></a>` : `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`}${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`
   : todo ? `<figure class="ph ph-empty ${cls}">${todoBox(todo)}</figure>` : '');
 const tab = (html, cls = '') => `<article class="t ${cls}"><div class="stone"><div class="stone-in">${html}</div></div></article>`;
 const marks = (arr) => `<ul class="marks">${arr.map((x) => `<li>${txt(x)}</li>`).join('')}</ul>`;
