@@ -14,7 +14,7 @@
       },
       {
         "term": "Moyen terme (2027-2029)",
-        "text": "D’ici la fin de mon apprentissage, je veux prendre en charge en autonomie une partie d’un projet client chez Altys, et améliorer l’infrastructure réseau de l’entreprise. Pour ma 3e année à l’ENSEEIHT, j’hésite entre deux spécialités : Systèmes embarqués et IoT critique, et Infrastructure Big Data et IoT."
+        "text": "D’ici la fin de mon apprentissage, je veux prendre en charge en autonomie une partie d’un projet client chez Altys, et améliorer l’infrastructure réseau de l’entreprise. Pour ma 3e année, je vise l’infrastructure et les réseaux, et je veux passer mon semestre 9 à l’étranger."
       },
       {
         "term": "Long terme (après 2029)",
@@ -41,7 +41,7 @@
       "what": [
         "Un réseau privé avec son propre plan d’adressage, testé avec ping.",
         "Une DMZ avec un serveur web Apache.",
-        "Une VM routeur placée entre les deux réseaux, prête pour l’étape du routage."
+        "Une VM routeur entre les deux réseaux : le réseau privé atteint maintenant la DMZ à travers elle (Figure 2)."
       ],
       "stack": [
         "VMware Workstation Pro",
@@ -50,14 +50,13 @@
         "Ligne de commande Linux"
       ],
       "role": "La première partie est individuelle. J’ai créé 3 VM : un poste du réseau privé, le serveur web de la DMZ et un routeur entre les deux. J’ai d’abord choisi Ubuntu 26.04, mais mon PC ne faisait pas tourner les 3 VM en même temps. Je suis passé à Lubuntu 26.04, une version plus légère, et le sujet demande justement un système assez léger pour faire tourner 3 ou 4 VM. La connexion avec les réseaux des autres étudiants se fera en groupe de 3.",
-      "status": "Les étapes 1.1 et 1.2 sont terminées : le réseau privé et la DMZ fonctionnent, et le serveur web affiche pour l’instant la page par défaut d’Apache.",
+      "status": "Le réseau privé, la DMZ et le routage entre les deux fonctionnent, et le serveur web affiche pour l’instant la page par défaut d’Apache.",
       "next": [
-        "Relier le réseau privé et la DMZ par le routeur.",
         "Avec mon groupe, relier nos réseaux, puis ajouter la traduction d’adresses (NAT) et un pare-feu avec iptables.",
         "Ajouter l’adressage automatique (DHCP), un reverse proxy et un serveur de noms (DNS)."
       ],
       "learnt": "J’ai appris à configurer une interface réseau en ligne de commande, ce que je n’avais jamais vraiment fait avant. J’ai aussi appris à vérifier ce que mon matériel peut supporter avant de choisir mes outils.",
-      "results": "3 VM qui tournent en même temps sur mon PC, les deux réseaux testés avec ping, et un serveur web Apache qui tourne dans la DMZ.",
+      "results": "3 VM qui tournent en même temps sur mon PC, le client qui atteint la DMZ à travers le routeur, et un serveur web Apache qui tourne dans la DMZ.",
       "pipeline": [
         "Réseau privé et DMZ",
         "Routage et interconnexion du groupe",
@@ -134,16 +133,8 @@
         "file": "assets/docs/job-ad.pdf"
       }
     ],
-    "linkedin": {
-      "check": "Poste actuel : Engineering Assistant - Apprenticeship chez Altys Technologies · titre = la même proposition de valeur que sur ce site"
-    },
-    "interviewGuide": [
-      "À quoi ressemble une semaine type dans votre poste ?",
-      "Parmi les compétences de cette offre, lesquelles comptent vraiment au quotidien, et lesquelles sont un plus ?",
-      "Comment êtes-vous passé de vos études à ce poste ?",
-      "Que feriez-vous à ma place pendant les 12 prochains mois ?",
-      "À qui d’autre devrais-je parler ?"
-    ],
+    "linkedin": {},
+    "interviewGuide": [],
     "interviews": [
       {
         "who": "Un ingénieur DevOps (il a demandé à rester anonyme)",

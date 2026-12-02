@@ -22,7 +22,7 @@
       },
       {
         "term": "Mid term (2027-2029)",
-        "text": "By the end of my apprenticeship, I want to handle part of a customer project on my own at Altys, and to improve the company's network infrastructure. For my third year at ENSEEIHT, I am choosing between two specialties: Critical Embedded Systems and IoT, and Big Data Infrastructure and IoT."
+        "text": "By the end of my apprenticeship, I want to handle part of a customer project on my own at Altys, and to improve the company's network infrastructure. For my third year, I am aiming for infrastructure and networks, and I want to spend my semester 9 abroad."
       },
       {
         "term": "Long term (after 2029)",
@@ -30,7 +30,7 @@
       }
     ],
     "pitch": {
-      "video": "TODO: the Google Drive link of your 3-minute pitch (shared as 'Anyone with the link'). Paste the normal link — the site turns it into a player.",
+      "video": "https://drive.google.com/file/d/1G4FZz5B9sA_mtSsccl0oinnBrOl1XgeI/view?usp=drive_link",
       "note": "My 3-minute elevator pitch: Now, Past, Future."
     }
   },
@@ -43,7 +43,7 @@
       "what": [
         "A private network with its own addressing plan, tested with ping.",
         "A DMZ with an Apache web server.",
-        "A router VM placed between the two networks, ready for the routing step."
+        "A router VM between the two networks: the private network now reaches the DMZ through it (Figure 2)."
       ],
       "stack": [
         "VMware Workstation Pro",
@@ -52,14 +52,13 @@
         "Linux command line"
       ],
       "role": "The first part is individual. I created 3 VMs: a computer of the private network, the web server of the DMZ and a router between them. I first chose Ubuntu 26.04, but my laptop could not run the 3 VMs at the same time. I switched to Lubuntu 26.04, a lighter version, and the course itself asks for a system light enough to run 3 or 4 VMs. The connection with the networks of the other students will be done in a group of 3.",
-      "status": "Steps 1.1 and 1.2 are done: the private network and the DMZ work, and the web server shows the default Apache page for now.",
+      "status": "The private network, the DMZ and the routing between them work, and the web server shows the default Apache page for now.",
       "next": [
-        "Connect the private network and the DMZ through the router.",
         "With my group, connect our networks, then add address translation (NAT) and a firewall with iptables.",
         "Add automatic addressing (DHCP), a reverse proxy and a name server (DNS)."
       ],
       "learnt": "I learnt to configure a network interface on the command line, something I had never really done before. I also learnt to check what my hardware can handle before I choose my tools.",
-      "results": "3 VMs running at the same time on my laptop, both networks tested with ping, and an Apache web server running in the DMZ.",
+      "results": "3 VMs running at the same time on my laptop, the client reaching the DMZ through the router, and an Apache web server running in the DMZ.",
       "pipeline": [
         "Private network and DMZ",
         "Routing and group interconnection",
@@ -152,7 +151,7 @@
     ],
     "linkedin": {
       "url": "https://www.linkedin.com/in/alexandre-lacouture-b48a63263",
-      "check": "Current position: Engineering Assistant - Apprenticeship at Altys Technologies · headline = the same value proposition as on this site"
+      "check": ""
     },
     "interviews": [
       {
@@ -170,13 +169,7 @@
         "learnt": "In his company, infrastructure engineers do both DevOps and SRE work, so there is no typical week, only a mix of small tasks and long projects. He says the job needs a wide base: systems, development, networking, security and cloud automation, plus a global vision, autonomy and calm during incidents. For him, the cloud won because of speed and automation: you can start 500 virtual machines in a few minutes and drive everything from code. Like my first interview, he warned me not to skip the basics because of AI. So I will build a personal project from end to end, from the spec to the deployment, on a cloud platform, to work on my weak point."
       }
     ],
-    "interviewGuide": [
-      "What does a typical week look like in your role?",
-      "Which skills from this job ad really matter day to day, and which ones are nice to have?",
-      "How did you get from your studies to this position?",
-      "What would you do in my place during the next 12 months?",
-      "Who else should I talk to?"
-    ]
+    "interviewGuide": []
   },
   "mobility": [
     {

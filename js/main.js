@@ -274,10 +274,10 @@ const BUILD = {
         <div class="scroll"><table class="stack"><thead><tr><th scope="col">${T().asks}</th><th scope="col">${T().bring}</th></tr></thead>
         <tbody>${j.match.map((m) => `<tr><td>${txt(m.need)}</td><td>${txt(m.me)}</td></tr>`).join('')}</tbody></table></div>
         <h4>${T().tailored}</h4><div class="docs">${c.documents.map(doc).join('')}</div>`, 'wide'),
-      tab(`<h3>2 · LinkedIn</h3><p>${isTodo(c.linkedin.url) ? txt(c.linkedin.url) : `<a class="btn" href="${esc(c.linkedin.url)}" target="_blank" rel="noopener">${T().myLinkedin}</a>`}</p><p class="small muted">${T().checked} ${esc(c.linkedin.check)}</p>`),
+      tab(`<h3>2 · LinkedIn</h3><p>${isTodo(c.linkedin.url) ? txt(c.linkedin.url) : `<a class="btn" href="${esc(c.linkedin.url)}" target="_blank" rel="noopener">${T().myLinkedin}</a>`}</p>${c.linkedin.check ? `<p class="small muted">${T().checked} ${esc(c.linkedin.check)}</p>` : ''}`),
       ...c.interviews.map((it, i) => tab(`<h3>${T().interview(i + 1)}</h3><p class="big-name" style="font-size:21px">${txt(it.who)}</p>
         <p class="small muted">${txt(it.company, true)} · ${txt(it.date, true)}</p><h4>${T().whyPerson}</h4><p>${txt(it.why)}</p><h4>${T().learnt}</h4><p>${txt(it.learnt)}</p>`)),
-      tab(`<details class="guide"><summary>${T().guide}</summary><ol>${c.interviewGuide.map((q) => `<li>${esc(q)}</li>`).join('')}</ol></details>`)
+      ...(c.interviewGuide?.length ? [tab(`<details class="guide"><summary>${T().guide}</summary><ol>${c.interviewGuide.map((q) => `<li>${esc(q)}</li>`).join('')}</ol></details>`)] : [])
     ];
   },
   mobility(d) {
@@ -306,7 +306,7 @@ const BUILD = {
     const lvl = known ? (req > 0 ? Math.min(1, done / req) : 1) : .15;
     const flameH = 14 + lvl * 46;
     return [
-      tab(`<h3>${T().civicH}</h3><p class="lead">${txt(c.intro)}</p><p class="small muted">${T().civicSub}</p>`),
+      tab(`<h3>${T().civicH}</h3><p class="lead">${txt(c.intro)}</p>`),
       tab(`<h3>${T().hours}</h3><div class="lantern"><svg viewBox="0 0 84 130" role="img" aria-label="${known ? T().hoursN(done) : T().hoursTodo}">
           <path class="frame" d="M42 2v12M24 20h36l-6 10H30zM28 30h28v80H28zM22 110h40l-6 14H28z"/>
           <ellipse class="flame" cx="42" cy="${n1(108 - flameH / 2)}" rx="11" ry="${n1(flameH / 2)}" opacity=".7"/>
@@ -438,7 +438,7 @@ function render() {
       <path class="a2" d="M120 820V320C120 150 245 45 380-6 515 45 640 150 640 320V820M180 820V340C180 190 280 100 380 56 480 100 580 190 580 340V820"/>
       <path class="a" d="M380 20v-14M372 12h16M150 420h-22M610 420h22M150 600h-22M610 600h22"/></svg>${scenery('spires', 'floor', 98, gate)}
     <div class="ts-in">
-      <p class="ts-sub">E-PORTFOLIO · CAM L3 FISA · ENSEEIHT</p>
+      <p class="ts-sub">E-PORTFOLIO · ENSEEIHT</p>
       <h1 class="ts-name">Alexandre Lacouture</h1>
       ${flourish(' class="ts-flo"')}
       <p class="ts-line">${txt(d.person.headline)}</p>
@@ -486,7 +486,7 @@ function setZone(id) {
   const z = ZONES.find((x) => x.id === id);
   document.documentElement.style.setProperty('--glow', zz(z).glow);
   $$('#gauge a').forEach((a) => (a.dataset.z === id ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current')));
-  document.title = `${zName(z)} — Alexandre Lacouture`;
+  document.title = `${zName(z)} - Alexandre Lacouture`;
 }
 
 /* ---------- parallaxe, profondeur, barre ---------- */

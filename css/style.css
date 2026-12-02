@@ -306,3 +306,4 @@ html[data-theme="light"] .crys .c2{fill:#fff;opacity:.6}
 .ph figcaption{font:italic 400 14px/1.4 var(--serif);padding:8px 10px;opacity:.85}
 .ph-zoom{display:block;cursor:zoom-in}.ph-zoom:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 .gallery .ph:has(figcaption) img{aspect-ratio:auto;height:auto}
+.bar{opacity:1}.bar:not(.on){background:none}.bar .bar-name,.bar .depth{transition:opacity .5s}.bar:not(.on) .bar-name,.bar:not(.on) .depth{opacity:0;pointer-events:none}.bar:not(.on) .map-btn{pointer-events:auto}
